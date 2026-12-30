@@ -1,1 +1,13 @@
-"assets": { "directory": "." }
+{
+  "name": "linear-transformation",
+  "compatibility_date": "2026-12-30",
+  "assets": {
+    "directory": "."
+  },
+  "observability": {
+    "enabled": true,
+    "traces": {
+      "enabled": true
+    }
+  }
+}
